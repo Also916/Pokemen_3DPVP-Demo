@@ -4,6 +4,8 @@
 
 [下载 Windows 试玩版 · Download for Windows](https://github.com/Also916/Pokemen_3DPVP-Demo/releases/latest/download/MosslightCamp-Windows-x64.zip)
 
+[更新日志 · Changelog](CHANGELOG.md)
+
 ## 中文
 
 五只可选宝可梦，一座实时对战竞技场。第一次试玩建议按 **F6** 进入人机特训，选择角色和对手，拖动滑块分配努力值，再确认开战。
