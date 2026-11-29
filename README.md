@@ -1,45 +1,41 @@
 # Mosslight Camp · 草地竞技场
 
-**Windows x64 Playtest | Windows 64 位试玩版**
+[下载 Windows x64 试玩包 · Download for Windows](https://github.com/Also916/Pokemen_3DPVP-Demo/releases/latest/download/MosslightCamp-Windows-x64.zip) · [版本更新记录 · Changelog](CHANGELOG.md) · [所有版本 · Releases](https://github.com/Also916/Pokemen_3DPVP-Demo/releases)
 
-[下载 Windows 试玩版 · Download for Windows](https://github.com/Also916/Pokemen_3DPVP-Demo/releases/latest/download/MosslightCamp-Windows-x64.zip)
+## 玩法
 
-[更新日志 · Changelog](CHANGELOG.md)
+在草地竞技场里操控一只宝可梦，进行实时 1 对 1 对战。用走位躲开弹道，用闪避避过关键攻击，在对方技能冷却时抓机会反击。闪避和多数招式共用能量，出招前可以看到预计消耗。默认每局 120 秒，场地会逐步缩小。击倒对手立即获胜；超时按剩余生命比例判定，相同则平局。
 
-## 中文
+- **营地练习**　按 1–6 切换皮卡丘、小火龙、杰尼龟、妙蛙种子、卡比兽和鲤鱼王。在卡比兽木偶前测试伤害和连招，也可以去池塘游泳。鲤鱼王是趣味角色，唯一招式是 Q 水溅跃，威力为 0。
+- **人机特训（F6）**　第一次试玩推荐从这里开始。选好自己和对手，拖动滑块分配最多 66 点努力值，单项上限 32 点。备战页可查看招式威力，AI 使用角色预设。
+- **双人联机（F9）**　两台 Windows 电脑运行同一版本并连接同一局域网。房主创建房间，来宾输入房主的局域网 IPv4 地址及端口（默认 UDP 7777）。瞄准对方按 F4 邀战，对方按 Y 接受，双方选角、分配努力值后开战。结算后可再来一局。同一台电脑双开时，来宾可连接 `127.0.0.1`。
 
-五只可选宝可梦，一座实时对战竞技场。第一次试玩建议按 **F6** 进入人机特训，选择角色和对手，拖动滑块分配努力值，再确认开战。
-
-1. 在本仓库的 **Releases** 打开最新试玩版，从 **Assets** 下载 `MosslightCamp-Windows-x64.zip`。
-2. 在 Windows 中右键 ZIP，选择 **全部解压**。请将解压出来的文件放在同一个文件夹内。
-3. 双击 **Play-Windowed.cmd** 以 1280 × 720 窗口启动，也可以直接运行 **MosslightCamp.exe**。试玩包已包含 Unity 运行时。
+**启动游戏**　下载上方 ZIP，右键选择“全部解压”，保留解压后的目录结构。双击 **Play-Windowed.cmd** 以 1280×720 窗口启动，或运行 **MosslightCamp.exe**。包内已含 Unity 运行时，无需安装编辑器。游戏内界面为中文。
 
 | 操作 | 按键 |
 | --- | --- |
-| 移动、跳跃、闪避 | WASD、空格、Shift |
-| 普通攻击、四个招式 | 鼠标左键、Q / E / F / R |
-| 操作帮助、招式详情 | F1、F5 |
-| 人机特训、联机面板 | F6、F9 |
+| 移动 / 跳跃 / 闪避 | WASD / 空格 / Shift |
+| 普攻 / 招式 | 鼠标左键 / Q、E、F、R，以当前角色技能栏为准 |
+| 锁定或解除目标 / 镜头缩放 | Tab 或鼠标中键 / 滚轮 |
+| 操作帮助 / 招式详情 / 声音设置 | F1 / F5 / F11 |
 
-**双人试玩**　两台电脑使用同一版本并接入同一局域网。房主按 F9 创建房间，另一位玩家输入房主的局域网 IPv4 地址和房间端口（默认 UDP 7777）加入。瞄准对方按 F4 发起邀战，双方选角并确认努力值后开战。`127.0.0.1` 仅用于同一台电脑双开。异地公网直连尚未实测。
+反馈问题时请附上版本号、使用角色、游戏模式和复现步骤。
 
-游戏内界面目前为中文。反馈时请附上试玩版本、角色、招式或触发步骤；截图能帮助我们复现。
+## How to play
 
-## English
+Control one Pokémon in a real-time, third-person duel. Sidestep projectiles, dodge a big hit and counter while the opponent’s move is on cooldown. Dodging and most moves draw from the same energy pool. A standard match lasts 120 seconds and the arena gradually shrinks. A knockout wins immediately. At timeout, the higher percentage of remaining health wins; equal percentages result in a draw.
 
-Choose from five Pokémon and battle in a real-time arena. For your first match, press **F6** for solo training, pick your fighter and opponent, assign effort points with the sliders, and confirm to start.
+- **Practice in camp.** Press 1–6 to switch between Pikachu, Charmander, Squirtle, Bulbasaur, Snorlax and Magikarp. Try combos against the Snorlax training dummy or swim in the pond. Magikarp is a novelty fighter with a single move, Splash (Q), which deals zero damage.
+- **Train against the AI (F6).** Start here for a first match. Pick both fighters, then use the sliders to allocate up to 66 effort points, with a maximum of 32 in any one stat. The preparation screen shows move power. The AI uses a preset build.
+- **Play a LAN duel (F9).** Use the same build on both Windows PCs and connect to the same LAN. The host creates a room. The guest enters the host’s LAN IPv4 address and port (UDP 7777 by default). Aim at the other player and press F4 to invite them. Press Y to accept, then pick fighters and allocate effort points. Both players can opt into a rematch. For two copies on one PC, connect to `127.0.0.1`.
 
-1. Open the latest playtest under **Releases** and download `MosslightCamp-Windows-x64.zip` from **Assets**.
-2. Right-click the ZIP in Windows and choose **Extract All**. Keep the extracted files and folders together.
-3. Double-click **Play-Windowed.cmd** to play in a 1280 × 720 window, or launch **MosslightCamp.exe** directly. The Unity runtime is included.
+**Launch on Windows x64.** Download the ZIP above, choose **Extract All**, and keep the files together. Open **Play-Windowed.cmd** for a 1280×720 window or launch **MosslightCamp.exe** directly. The Unity runtime is included. The in-game interface is in Chinese.
 
 | Action | Input |
 | --- | --- |
-| Move, jump, dodge | WASD, Space, Shift |
-| Basic attack, four moves | Left mouse button, Q / E / F / R |
-| Controls, move details | F1, F5 |
-| Solo training, multiplayer | F6, F9 |
+| Move / jump / dodge | WASD / Space / Shift |
+| Basic attack / equipped moves | Left mouse button / Q, E, F, R, as shown on the fighter’s HUD |
+| Toggle target lock / zoom | Tab or middle mouse button / scroll wheel |
+| Controls / move details / audio settings | F1 / F5 / F11 |
 
-**Two-player LAN test**　Use the same build on both PCs and join the same local network. The host opens F9 and creates a room. The guest enters the host’s LAN IPv4 address and room port (UDP 7777 by default). Aim at the other player and press F4 to invite them. Both players choose a fighter and confirm their effort points to start. Use `127.0.0.1` only when running both copies on the same PC. Internet play across separate networks has not been verified.
-
-The in-game interface is currently in Chinese. When sharing feedback, include the playtest version, fighter, move and steps to reproduce. Screenshots are welcome.
+When reporting an issue, include the release tag, fighter, game mode and steps to reproduce.
