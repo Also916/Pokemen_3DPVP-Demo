@@ -1,5 +1,17 @@
 # 更新日志 · Changelog
 
+## demo-2026.11.30
+
+### 中文
+
+- 更新营地试玩版 UI。
+- 调整暴击与破招打断倍率、达人带与焦点镜的参数，以及妙蛙种子、小火龙、皮卡丘、卡比兽和杰尼龟的部分招式数值。
+
+### English
+
+- Updated the camp demo UI.
+- Adjusted critical-hit and charge-interrupt multipliers, Expert Belt and Scope Lens parameters, and selected moves for Bulbasaur, Charmander, Pikachu, Snorlax, and Squirtle.
+
 ## demo-2026.11.29.2
 
 ### 中文
